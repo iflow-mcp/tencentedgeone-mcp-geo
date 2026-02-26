@@ -1,15 +1,1 @@
-{
-  "name": "mcp-geo-server",
-  "version": "0.0.1",
-  "description": "A tool to get user geolocation information",
-  "main": "index.ts",
-  "type": "module",
-  "scripts": {},
-  "keywords": [],
-  "author": "EdgeOne Pages",
-  "license": "MIT",
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.7.0",
-    "zod": "^3.24.2"
-  }
-}
+{"name": "@iflow-mcp/tencentedgeone-mcp-geo", "version": "0.0.1", "description": "A tool to get user geolocation information", "main": "index.ts", "type": "module", "bin": {"iflow-mcp-tencentedgeone-mcp-geo": "./dist/index.js"}, "scripts": {"build": "tsc", "prepack": "npm run build"}, "keywords": [], "author": "EdgeOne Pages", "license": "MIT", "dependencies": {"@modelcontextprotocol/sdk": "^1.7.0", "zod": "^3.24.2"}, "devDependencies": {"@types/node": "^20", "typescript": "^5", "tsx": "^4.19.2"}}
